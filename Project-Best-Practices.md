@@ -18,3 +18,38 @@ This is the process we should follow whenever contributing work to the project.
 1. **Pull Request**: Once all work commits for a particular issue are in, create a **pull request** to merge your work back into main.  This should also reference the **issue** as outlined above as well as provide any other needed context, potential risks, etc.
 1. **Review**:  All **pull requests** require a review before **merge** to main. Don't self reslove your PR unless you're certain there will be no wake, ping the Discord for a reviewer instead.
 1. **Merge**: Once a **pull request** is approved by a reviewer, you or the reviewer should merge the **pull request**, close the **issue**, and ping the discord to notify folks of the update to main.
+
+# GitHub Project Structure
+> This section explains the project structure in GitHub 
+
+## GitHub Project
+This project will be entirely managed from the GitHubs internal Project system.  The project is available [here](https://github.com/orgs/PlayDieRepeat/projects/1).
+
+### Project Views
+The project contains a number of views to look at currently backlogged Issues.
+- **Milestone Kanban**: Each Milestone has a kanban view with everyones open issues assigned to that milestone.
+- **Contributor Issues Table**: Each contributor has a table of issues, opened and closed, sorted by status.
+- **Unassigned Issues Table**: This table lists all issues that havent been assigned to a contributor.
+
+Ping the Discord if there's new views that would be useful for keeping tack of work.
+
+## Project Components
+Github Projects are split into a number of components for tracking working.
+
+### Wiki
+We'll utilize the GitHub wiki, the one you're looking at right now, for the majority of project documentation.  Documentation is done in markdown so should be pretty flexible.  We can reevaluate the need for any outside documentation as it comes up.
+
+### Milestones
+These are high level goals for the project and we'll continue to create and update these as we go along.  All milestones should have a due date (*which is flexible, don't worry*).  Any issues should track to a milestone, but multiple milestones can be worked on simultaneously.
+
+**Current Milestones**:
+* **Refamiliarization**: This is about taking time to get familiar with the project as it currently exists, the code, and Unity as a whole. This is also a good time to gather documentation about these things and just get the lay of hte land.
+* **First Pass Refactor**: There's a lot of code cleanup to do from what was a pretty hacky game jam prototype.  The idea here is to take the existing code and systems and make them more extensible and robust so that we're not building on a shakey foundation.  Ideally, we're not adding new systems here, just making the existing ones better and cleaner.
+
+### Issues
+`TODO`
+
+
+### Pull Requests
+`TODO`
+
