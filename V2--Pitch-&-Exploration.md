@@ -64,4 +64,4 @@ Mission structure likes fall into a couple of categories:
 Heat Signature and MGSV both do a good job of giving you details on a mission in advance, like difficulty, objective, reward and letting you choose what to do.
 
 ## Progression
-...
+`TODO`
