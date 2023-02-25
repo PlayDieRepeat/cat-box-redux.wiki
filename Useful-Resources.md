@@ -5,6 +5,7 @@
 * **[Unity Documentation](https://docs.unity.com/)**: Documentation hub for Unity.
 * **[Best Practices for Organizing Your Unity Project](https://unity.com/how-to/organizing-your-project)**: Document outline organizational standards for large Unity projects.
 * **[Unity Answers](https://answers.unity.com/index.html)**: Question and answer forum for Unity.
+* **[Input System Documentation](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.5/manual/index.html)**: Documentation on the new Unity Input System.
 
 ## Videos
 * **[Unity Tips Tutorial](https://learn.unity.com/tutorial/unity-tips#)**: A collection of basic tips and tricks for Unity. Slightly old but still useful.
@@ -15,6 +16,7 @@
 * **[Unity Open Project](https://github.com/UnityTechnologies/open-project-1)**: Small opensource game project developed by Unity and the community.
 * **[Unity Design Patterns](https://github.com/Naphier/unity-design-patterns)**: Example project of a number of useful design patterns implemented in Unity.
 * **[Unity Script Collection](https://github.com/michidk/Unity-Script-Collection)**: Big collection of Unity scripts for different purposes.
+
 
 
 # Unity Scriptable Object Resources
